@@ -2,7 +2,7 @@ name: fluttering_iap
 description: >
   In-app purchase module for the Fluttering toolkit. Unified Google Play
   Billing / StoreKit and Huawei IAP with a single product catalog API.
-version: 4.0.0
+version: 4.0.1
 homepage: https://github.com/alexngo09092k/fluttering_iap
 repository: https://github.com/alexngo09092k/fluttering_iap
 
